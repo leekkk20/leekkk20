@@ -33,7 +33,9 @@
 
 | 프로젝트 | 맡은 일 |
 |---|---|
-| [롤 전적 검색](https://www.ctrl4-lol.com/?lol) | 회원가입 · 로그인 API, 전적 / 매치 데이터 저장 |
-| [식단관리](https://diet.ctrl4-lol.com/) | DB 설계 · 관리 |
+| [롤 전적 검색](https://www.ctrl4-lol.com/?lol) | JWT 인증 · 접근 제어, 회원가입 · 로그인 API, 외부 API 연동 전적 / 매치 데이터 적재 |
+| [식단관리](https://diet.ctrl4-lol.com/) | DB 설계 · 관리, JWT 인증, 공통 오류 처리, 맞춤 식단 추천 |
+
+사용 기술: Java · Spring Boot · Spring Security · JWT · MyBatis · PostgreSQL
 
 <sub>팀 저장소는 비공개로 운영하고 있습니다.</sub>
