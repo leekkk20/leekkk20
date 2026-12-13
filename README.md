@@ -11,7 +11,7 @@
 | Backend | Java, Spring Boot, Spring Batch, Spring Data JDBC, MyBatis, C, C++, Pro*C |
 | Frontend | Nexacro14, JavaScript, Visual C++ |
 | 연동 | REST API, Kafka, API Gateway, 전문 송수신, Tuxedo |
-| Database | Tibero, Oracle, Redis |
+| Database | Tibero, Oracle, MySQL, PostgreSQL, Redis |
 | Infra · 운영 | Kubernetes, ArgoCD, Jenkins, ELK |
 | 협업 | Git, SVN, Jira, Confluence |
 
